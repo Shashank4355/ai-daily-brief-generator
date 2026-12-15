@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Daily Brief</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">◐</span>
+      <div>
+        <h1>Daily Brief</h1>
+        <p class="sub">Weather, news and your calendar, ranked and blended by AI.</p>
+      </div>
+    </div>
+    <span id="health" class="pill muted">checking…</span>
+  </header>
+
+  <main class="layout">
+    <!-- Inputs -->
+    <form id="form" class="card inputs" autocomplete="off">
+      <h2>Your preferences</h2>
+
+      <label class="field">
+        <span>Location</span>
+        <input id="location" value="Lehi, UT" placeholder="City, State or Country" required>
+      </label>
+
+      <div class="field">
+        <span>Interests <small>(press Enter to add)</small></span>
+        <div class="chips-input" id="interestBox">
+          <input id="interestInput" placeholder="e.g. AI, real estate">
+        </div>
+      </div>
+
+      <div class="field">
+        <span>Tone</span>
+        <div class="segmented" id="tone">
+          <button type="button" data-v="professional" class="on">Professional</button>
+          <button type="button" data-v="casual">Casual</button>
+          <button type="button" data-v="concise">Concise</button>
+        </div>
+      </div>
+
+      <details class="field">
+        <summary>Custom RSS feeds <small>(optional)</small></summary>
+        <textarea id="rss" rows="2" placeholder="One feed URL per line"></textarea>
+      </details>
+
+      <div class="field">
+        <div class="row-between">
+          <span>Simulated calendar <small>(times local to the location)</small></span>
+          <label class="switch"><input type="checkbox" id="calOn" checked> include</label>
+        </div>
+        <div id="events" class="events"></div>
+        <button type="button" id="addEvent" class="link">+ Add event</button>
+      </div>
+
+      <button id="go" class="primary" type="submit">Generate my brief</button>
+      <p id="formError" class="error" hidden></p>
+    </form>
+
+    <!-- Output -->
+    <section class="output">
+      <article id="briefCard" class="card brief empty">
+        <div id="placeholder" class="placeholder">
+          <p>Your brief will appear here.</p>
+          <p class="muted">The AI pulls live weather (Open-Meteo), news (Google News RSS) and your simulated calendar,
+            decides what matters most today, and writes about 200 words.</p>
+        </div>
+        <div id="loading" class="loading" hidden>
+          <div class="bar"></div>
+          <p id="loadingText">Fetching sources…</p>
+        </div>
+        <div id="result" hidden>
+          <div class="meta" id="meta"></div>
+          <h2 id="headline"></h2>
+          <div id="briefText" class="brief-text"></div>
+          <div id="sources" class="sources"></div>
+          <p id="warnings" class="warn" hidden></p>
+        </div>
+      </article>
+
+      <article id="whyCard" class="card" hidden>
+        <h3>Why this order <small class="muted">AI ranking, with the rules engine's pre-score for comparison</small></h3>
+        <ol id="why" class="why"></ol>
+      </article>
+
+      <article id="askCard" class="card" hidden>
+        <h3>Ask your assistant</h3>
+        <div class="suggest" id="suggest">
+          <button type="button">What's the top news today?</button>
+          <button type="button">Do I need a jacket or umbrella?</button>
+          <button type="button">Any conflicts on my calendar?</button>
+        </div>
+        <form id="askForm" class="ask">
+          <input id="question" placeholder="Ask about today's weather, news or schedule…" maxlength="500">
+          <button class="primary small" type="submit">Ask</button>
+        </form>
+        <div id="answers" class="answers"></div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="foot muted">Data: Open-Meteo · Google News RSS · simulated calendar. Model: <span id="modelName">Gemini</span></footer>
+  <script src="/static/app.js"></script>
+</body>
+</html>

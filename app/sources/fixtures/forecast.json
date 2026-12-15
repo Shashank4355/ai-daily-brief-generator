@@ -1,0 +1,40 @@
+{
+  "latitude": 40.39,
+  "longitude": -111.85,
+  "timezone": "America/Denver",
+  "current": {
+    "time": "2026-12-15T07:00",
+    "temperature_2m": 24.1,
+    "apparent_temperature": 15.8,
+    "weather_code": 71,
+    "wind_speed_10m": 9.2
+  },
+  "daily_units": {
+    "temperature_2m_max": "°F",
+    "temperature_2m_min": "°F",
+    "wind_speed_10m_max": "mp/h",
+    "wind_gusts_10m_max": "mp/h"
+  },
+  "daily": {
+    "time": ["2026-12-15"],
+    "weather_code": [75],
+    "temperature_2m_max": [31.4],
+    "temperature_2m_min": [18.2],
+    "precipitation_probability_max": [85],
+    "precipitation_sum": [0.62],
+    "wind_speed_10m_max": [18.5],
+    "wind_gusts_10m_max": [34.0],
+    "uv_index_max": [1.6],
+    "sunrise": ["2026-12-15T07:45"],
+    "sunset": ["2026-12-15T17:02"]
+  },
+  "hourly": {
+    "time": [
+      "2026-12-15T06:00", "2026-12-15T07:00", "2026-12-15T08:00", "2026-12-15T09:00",
+      "2026-12-15T10:00", "2026-12-15T11:00", "2026-12-15T12:00", "2026-12-15T13:00",
+      "2026-12-15T14:00", "2026-12-15T15:00", "2026-12-15T16:00", "2026-12-15T17:00",
+      "2026-12-15T18:00", "2026-12-15T19:00"
+    ],
+    "precipitation_probability": [20, 25, 35, 45, 55, 70, 80, 85, 85, 75, 60, 40, 25, 15]
+  }
+}

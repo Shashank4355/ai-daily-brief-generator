@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>"AI" - Google News</title>
+    <item>
+      <title>Major AI lab releases new open-weight model - The Verge</title>
+      <link>https://example.com/a</link>
+      <pubDate>Tue, 15 Dec 2026 10:00:00 GMT</pubDate>
+      <description>&lt;a href="https://example.com/a"&gt;Major AI lab releases new open-weight model&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color="#6f6f6f"&gt;The Verge&lt;/font&gt;</description>
+      <source url="https://www.theverge.com">The Verge</source>
+    </item>
+    <item>
+      <title>BREAKING: Chipmaker halts shipments after export rule change - Reuters</title>
+      <link>https://example.com/b</link>
+      <pubDate>Tue, 15 Dec 2026 11:30:00 GMT</pubDate>
+      <description>Shipments were paused pending review.</description>
+      <source url="https://www.reuters.com">Reuters</source>
+    </item>
+  </channel>
+</rss>
